@@ -1,0 +1,276 @@
+.attribution {
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+main {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 140px;
+  font-family: "Rubik", sans-serif;
+}
+
+.app {
+  background-color: hsl(270, 20%, 96%);
+  border-radius: 30px;
+  box-shadow: 10px 10px 44px -7px rgba(177, 177, 177, 0.75);
+  border: 10px solid #fff;
+  overflow: hidden;
+  position: relative;
+}
+
+.app__overlay {
+  position: absolute;
+  background-color: #fff;
+  width: 120px;
+  height: 17px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 0 0 14px 14px;
+}
+
+.app__header {
+  background: linear-gradient(
+    90deg,
+    rgba(136, 56, 255, 1) 0%,
+    rgba(233, 66, 255, 1) 100%
+  );
+  display: flex;
+  align-items: center;
+  color: #fff;
+  padding: 10px;
+  padding-top: 30px;
+  border-radius: 0 0 5px 5px;
+}
+
+.app__header i {
+  font-size: 10px;
+}
+
+.fa-ellipsis-vertical {
+  margin-left: auto;
+}
+
+.app__user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.app__user img {
+  width: 25px;
+  height: auto;
+  border-radius: 50%;
+  border: 1px solid #fff;
+  margin-left: 5px;
+}
+
+.app__user-label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.app__user strong {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.app__user small {
+  font-size: 10px;
+  font-weight: 400;
+  color: hsl(276, 100%, 81%);
+}
+
+.app__chat {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  min-width: 240px;
+}
+
+.app__bubble {
+  font-size: 9px;
+  max-width: 140px;
+  padding: 7px;
+  line-height: 1.4;
+}
+
+.app__user-bubble {
+  background-color: #eee5f3;
+  color: hsl(276, 55%, 52%);
+  border-radius: 10px 10px 10px 3px;
+}
+
+.app__client-bubbles {
+  align-self: flex-end;
+  margin: 10px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.app__client-bubble {
+  background-color: #fff;
+  color: hsl(270, 7%, 64%);
+  border-radius: 10px 10px 3px 10px;
+  box-shadow: 5px 5px 10px -7px rgba(177, 177, 177, 0.75);
+  align-self: flex-end;
+}
+
+.app__dog-pics {
+  display: flex;
+  gap: 10px;
+}
+
+.app__dog-pics img {
+  width: 40px;
+  border-radius: 10px;
+}
+
+.app__price {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(
+    270deg,
+    rgba(136, 56, 255, 1) 0%,
+    rgba(233, 66, 255, 1) 100%
+  );
+  padding: 8px 10px;
+  max-width: 180px;
+  color: #fff;
+  border-radius: 10px 10px 10px 3px;
+  gap: 8px;
+}
+
+.app__circle {
+  height: 14px;
+  width: 14px;
+  border-radius: 50%;
+  border: 1px solid hsl(289, 100%, 72%);
+}
+
+.app__price small {
+  font-size: 9px;
+}
+
+.app__price strong {
+  margin-left: auto;
+  font-size: 13px;
+}
+
+.app__type {
+  display: flex;
+  color: hsl(206, 6%, 79%);
+  padding: 4px 6px;
+  background-color: #fff;
+  margin: 5px 8px 10px 8px;
+  border-radius: 50px;
+}
+
+.app__type small {
+  font-size: 9px;
+  margin-left: 10px;
+}
+
+.app__type i {
+  color: #fff;
+  background-color: hsl(271, 36%, 24%);
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  margin-left: auto;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.explanation {
+  max-width: 430px;
+}
+
+.explanation h1 {
+  font-size: 40px;
+  font-weight: 500;
+  color: hsl(271, 36%, 24%);
+  margin-bottom: 30px;
+}
+
+.explanation p {
+  color: hsl(206, 6%, 79%);
+  line-height: 1.6;
+}
+
+.decoration-left {
+  position: absolute;
+  height: 90%;
+  width: 370px;
+  background: linear-gradient(
+    0deg,
+    rgba(136, 56, 255, 1) 0%,
+    rgba(233, 66, 255, 1) 100%
+  );
+  top: 0;
+  left: 0;
+  border-radius: 0 0 185px 185px;
+  z-index: -1;
+}
+
+.decoration-right {
+  position: absolute;
+  height: 90%;
+  width: 370px;
+  background: #f8f4f9;
+  bottom: 0;
+  right: 0;
+  border-radius: 185px 185px 0 0;
+  z-index: -2;
+}
+
+@media (max-width: 880px) {
+  main {
+    gap: 60px;
+  }
+
+  .decoration-left {
+    height: 80%;
+    left: -180px;
+  }
+
+  .decoration-right {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+    padding: 50px 20px;
+  }
+
+  .explanation {
+    text-align: center;
+  }
+
+  .decoration-left {
+    height: 60%;
+  }
+}
